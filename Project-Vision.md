@@ -46,7 +46,7 @@ This is the initial risk list; the risks are listed in priority order from top t
 ![](risk_1.PNG)
 ![](risk_2.PNG)
 
-# Software development process: - Asad
+# Software development process: 
 
 ## Agile Methodology (Scrum Agile Model)
 The Scrum Agile Model is inspired by the Iterative and Incremental model, It defines a way for a team to work to reach a common goal. This development lifecycle recognizes and assumes that requirements and goals need to change and challenges the assumptions within traditional waterfall model approaches. The Scrum model is a data-driven approach to sharing information and process improvements.
