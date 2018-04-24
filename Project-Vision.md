@@ -7,6 +7,7 @@ The business problem that is being addressed and the value to your organization 
 High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
 4.	Scope/initial requirements: - Lee
 A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
+![](usecase.PNG)
 5.	Cost estimation & Funding strategy: - Lee
 The estimated cost of the project, presented as a range, and an indication of the funding approach for the project. 
 6.	Release plan: - Asad
