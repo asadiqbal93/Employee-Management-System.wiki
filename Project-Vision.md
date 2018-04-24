@@ -15,6 +15,20 @@ The project schedule showing number of iterations, their durations, and expected
 
 ***
 
+**Problem**
+In every company regardless of size, there will always be employees. Years ago, the way employers kept track of their employees is through documentation. Each employee had an individual file, stored away in a file cabinet. This method of employee management was all that companies could do back then, and it had many weaknesses. Any changes had to be performed manually with a pen, the files were made of paper, so they were susceptible to water damage and writing errors. They also did not account for human error, such as when a person working on the file missed out a field or so. 
+With the advent of computers, having a good employee management system allows a company to have some peace of mind when it comes to keeping track of their employees. This service is valuable to our organization as it also applies to us, as we have employees to manage and also this is our source of revenue as we are the developers for this project.
+
+***
+**Scope/Initial Requirements**
+
+
+***
+
+**Cost estimation & Funding strategy**
+
+
+***
 **Risk Management Strategy**
 Management of risk is a vital task for the Project Leader/Manager. The initial task is to identify the potential risk posed to the project which can be seen in the Initial Risk List after the project team discussed and identified them. The mitigation strategies implemented are going to be discussed below.
 
@@ -25,7 +39,8 @@ This is the initial risk list; the risks are listed in priority order from top t
 
 ***
 
-
+![](risk_1.PNG)
+![](risk_2.PNG)
 
 8.	Assumptions: - Asad
 A list of key assumptions and decisions (if applicable).
