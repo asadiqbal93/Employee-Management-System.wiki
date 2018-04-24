@@ -1,5 +1,4 @@
-# Project Vision:
-***
+
 # Executive Summary
 
 ***
@@ -14,7 +13,7 @@ With the advent of computers, having a good employee management system allows a 
 
 ***
 # Scope/Initial Requirements
-	In this day and age, there are thousands of companies globally with varying sizes, and all of them share one need in common – the need for an easier way to manage their employees. One solution to their problems is an Employee Management System. An Employee Management System is a program that allows a company to more efficiently manage their employees, by providing an easy-to-use, and secure platform for them to use. This program will allow administrators to add, remove or modify an employee’s record with ease. It is also secure, as the data can be stored on a cloud – as insurance for the company should they face any hardware malfunction. In the end, our goal is to create an Employee Management System for companies to purchase and use. It should be noted however, that this program mainly functions as a Management System for Employee tracking, and should not be used for anything else as the program has its limitations. The limitations involve most anything outside the scope of this project, so it will not function well as an inventory management system, for example. The current stakeholders are the development team, and our goal is as follows:
+In this day and age, there are thousands of companies globally with varying sizes, and all of them share one need in common – the need for an easier way to manage their employees. One solution to their problems is an Employee Management System. An Employee Management System is a program that allows a company to more efficiently manage their employees, by providing an easy-to-use, and secure platform for them to use. This program will allow administrators to add, remove or modify an employee’s record with ease. It is also secure, as the data can be stored on a cloud – as insurance for the company should they face any hardware malfunction. In the end, our goal is to create an Employee Management System for companies to purchase and use. It should be noted however, that this program mainly functions as a Management System for Employee tracking, and should not be used for anything else as the program has its limitations. The limitations involve most anything outside the scope of this project, so it will not function well as an inventory management system, for example. The current stakeholders are the development team, and our goal is as follows:
 
 -	To create a usable Employee Management System
 -	To improve the User Interface of the system
