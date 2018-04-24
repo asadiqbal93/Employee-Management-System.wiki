@@ -25,6 +25,7 @@ With the advent of computers, having a good employee management system allows a 
 ***
 # Scope/Initial Requirements
 	In this day and age, there are thousands of companies globally with varying sizes, and all of them share one need in common – the need for an easier way to manage their employees. One solution to their problems is an Employee Management System. An Employee Management System is a program that allows a company to more efficiently manage their employees, by providing an easy-to-use, and secure platform for them to use. This program will allow administrators to add, remove or modify an employee’s record with ease. It is also secure, as the data can be stored on a cloud – as insurance for the company should they face any hardware malfunction. In the end, our goal is to create an Employee Management System for companies to purchase and use. It should be noted however, that this program mainly functions as a Management System for Employee tracking, and should not be used for anything else as the program has its limitations. The limitations involve most anything outside the scope of this project, so it will not function well as an inventory management system, for example. The current stakeholders are the development team, and our goal is as follows:
+
 -	To create a usable Employee Management System
 -	To improve the User Interface of the system
 -	To improve on the functionality of the system
@@ -72,6 +73,31 @@ iii.	Burn down chart
 i.	Sprint Planning
 ii.	Daily Scrum
 iii.	Spring Review & Retrospective
+
+### Advantages
+•	Helps the company in saving time and money
+•	Fast moving, cutting edge developments can be coded and tested rapidly which can rectify any mistake 
+•	Clear visibility of the project development as there is a daily meeting between the scrum master and scrum team 
+        members in which 3 questions are address. 
+•	1) What have you completed since the last meeting
+•	2) What is the plan of action for today?
+•	3)  What issues if any are hindering the progress of the project?
+•	Like any other agile methodology, this is also iterative in nature and requires feedback from the product owner at 
+        every stage.
+•	Due to the short sprints of 7 days for example the feedback from the product owner can be adjusted according to his/her requirements easily.
+•	Easier to deliver a quality product in a scheduled time
+•	Overhead cost in terms of process and management is minimal thus leading to a rapid and cheap result.
+### Disadvantages 
+•	Lacks project design
+•	Adding stories mid-spring can be a major factor which could slow down the development process
+•	Lack of sponsor support
+•	Insufficient training of the scrum team required to develop a product
+•	Excessive preparation or planning for the development phase
+•	Task being allocated instead of adopted(chosen)
+•	Conflicting/ Split roles (scrum master / owner / developer)
+•	Wasted daily standup with problem solving
+•	Too much time spent in each sprint
+•	Product owner may really want a fixed sprint (since it will be a working product in development)
 
 An indication of the process being followed (if applicable).
 # Other project details (where applicable): 
