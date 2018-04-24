@@ -80,3 +80,4 @@ b.	budget constraints
 c.	communication plans
 d.	escalation procedures, and
 e.	governance strategy.
+![](scrum.PNG)
