@@ -25,7 +25,6 @@ This is the initial risk list; the risks are listed in priority order from top t
 
 ***
 
-
 8.	Assumptions: - Asad
 A list of key assumptions and decisions (if applicable).
 9.	Software development process: - Asad
