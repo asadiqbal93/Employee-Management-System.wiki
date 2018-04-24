@@ -74,10 +74,23 @@ ii.	Daily Scrum
 iii.	Spring Review & Retrospective
 
 An indication of the process being followed (if applicable).
-10.	Other project details (where applicable): 
+# Other project details (where applicable): 
 a.	team makeup (resourcing plan)
+- The team consists of 3 developers. Lee Hon Meng, Asad Iqbal, and Ivan Kho Wen How. Asad and Lee are in charge of the programming and bug fixing side of the project, whereas Ivan is in charge of the visual elements of the project.
+
 b.	budget constraints
+- We have a very limited budget, but we do not have much to pay for.
+
 c.	communication plans
-d.	escalation procedures, and
+- WhatsApp
+- Discord
+- Slack
+- Daily scrum meetings
+
+d.	escalation procedures
+- Should an issue escalate, our plan of action is to have a group meeting in order to hash out any dissatisfaction. The way to solve a problem is to list down the pros and cons of any issues or decisions and to have a voting process in order to decide.
+
 e.	governance strategy.
+- Our governance strategy is rather non-hierarchical. Each member has their own specialities, and since there are so few of us in the team, we are a very tight knit team where decisions made are approved by most, if not all of the members. We believe in working together as a team, so that the final product can be as close as possible to what we originally envisioned.
+
 ![](scrum.PNG)
