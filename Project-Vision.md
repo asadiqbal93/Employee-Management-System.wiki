@@ -1,8 +1,21 @@
 
 # Executive Summary
 
+What we’ll be working on is an Employee Management System (EMS). As the name suggests, it’s meant to be a system to manage employees - mostly keeping track of all employee details, what departments they’re working on, their wages and their join dates.
+
+Nowadays, as companies get larger and larger, more sophisticated systems beyond mere paper and pencil are needed to accurately keep track of employees. Especially as companies expand with more branches and transferring records from branch to branch becomes far more than a simple chore, a faster alternative is required. Preferably a digital one too, as digital copies are far easier to maintain and peruse than paper, and will also be more convenient to use going forward as more and more systems make the move to a digital format.
+
+In order to perform this task, the software we’re working on will need to be able to keep comprehensive logs on all employees in a given company, while being flexible enough to accommodate different company structures, such as different departments. It will also be able to generate simplified reports in an easy to read format for the higher ups to read.
+
+In the future, as we develop the system, it should eventually gain the ability to generate more advanced reports for different purposes, as well as be able to manage leaves. There can also be a space for performance ratings and other comments to help companies get maximum use out of their employees, and even skill ratings in certain areas. These can help identify staff who are in need of training, or can be shifted to another role where they can do more good. The system should also incorporate permissions to ensure that only authorized people can access certain information and perform certain tasks.
+
+
 ***
 # Initial Architecture
+
+The client-server architecture is best-suited for this software, as all employee records should be managed by a central server. The server will manage the database, while the clients handle the displaying of data and send and receive data requests to and from the master. As the software is quite minimalistic, a browser would be able to act as a client from most computers, even with the barest of hardware necessary for operation.
+
+Alternatively there’s also the peer-to-peer architecture, which would allow the employee records to be accessed from any computer with the software installed. However, it would then open up the records to easier tampering so it would be more secure to have the software operate on a single main server and allow clients to connect to it instead. The records are unlikely to be updated on an hourly basis, so there is no need for them to be constantly available for editing after all.
 
 
 ***
