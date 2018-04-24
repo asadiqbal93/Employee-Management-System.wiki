@@ -46,8 +46,6 @@ This is the initial risk list; the risks are listed in priority order from top t
 ![](risk_1.PNG)
 ![](risk_2.PNG)
 
-8.	Assumptions: - Asad
-A list of key assumptions and decisions (if applicable).
 # Software development process: - Asad
 
 ## Agile Methodology (Scrum Agile Model)
@@ -94,22 +92,22 @@ iii.	Spring Review & Retrospective
 
 An indication of the process being followed (if applicable).
 # Other project details (where applicable): 
-a.	team makeup (resourcing plan)
+a.	Team Makeup (resourcing plan)
 - The team consists of 3 developers. Lee Hon Meng, Asad Iqbal, and Ivan Kho Wen How. Asad and Lee are in charge of the programming and bug fixing side of the project, whereas Ivan is in charge of the visual elements of the project.
 
-b.	budget constraints
+b.	Budget Constraints
 - We have a very limited budget, but we do not have much to pay for.
 
-c.	communication plans
+c.	Communication Plans
 - WhatsApp
 - Discord
 - Slack
 - Daily scrum meetings
 
-d.	escalation procedures
+d.	Escalation Procedures
 - Should an issue escalate, our plan of action is to have a group meeting in order to hash out any dissatisfaction. The way to solve a problem is to list down the pros and cons of any issues or decisions and to have a voting process in order to decide.
 
-e.	governance strategy.
+e.	Governance Strategy.
 - Our governance strategy is rather non-hierarchical. Each member has their own specialities, and since there are so few of us in the team, we are a very tight knit team where decisions made are approved by most, if not all of the members. We believe in working together as a team, so that the final product can be as close as possible to what we originally envisioned.
 
 ![](scrum.PNG)
