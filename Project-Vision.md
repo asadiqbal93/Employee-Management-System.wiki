@@ -12,7 +12,13 @@ The estimated cost of the project, presented as a range, and an indication of th
 6.	Release plan: - Asad
 The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 7.	Risks: - Asad
-A list of the critical project risks, mitigation strategies, and contingency plans.
+**Risk Management Strategy**
+Management of risk is a vital task for the Project Leader/Manager. The initial task is to identify the potential risk posed to the project which can be seen in the Initial Risk List after the project team discussed and identified them. The mitigation strategies implemented are going to be discussed below.
+
+**Initial Risk List**
+This is the initial risk list; the risks are listed in priority order from top to bottom. Descriptions are provided below the table. Risks with a pre-mitigation magnitude of 2.0 or below are not listed.
+
+
 8.	Assumptions: - Asad
 A list of key assumptions and decisions (if applicable).
 9.	Software development process: - Asad
