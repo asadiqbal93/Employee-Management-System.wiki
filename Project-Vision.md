@@ -25,8 +25,8 @@ This is the initial risk list; the risks are listed in priority order from top t
 
 ***
 
-![](risk_1.png)
-![](risk_2.png)
+![](risk_1.PNG)
+![](risk_2.PNG)
 
 8.	Assumptions: - Asad
 A list of key assumptions and decisions (if applicable).
