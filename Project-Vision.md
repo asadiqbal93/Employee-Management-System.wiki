@@ -11,6 +11,8 @@ A summary of the scope, potentially including a list of the major stakeholder go
 The estimated cost of the project, presented as a range, and an indication of the funding approach for the project. 
 6.	Release plan: - Asad
 The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
+![](gantt.PNG)
+
 7.	Risks: - Asad
 
 ***
