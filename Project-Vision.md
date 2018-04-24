@@ -1,4 +1,4 @@
-#Project Vision:
+# Project Vision:
 
 1.	Executive Summary - Lee
 2.	Problem:  - Lee
@@ -17,12 +17,12 @@ The project schedule showing number of iterations, their durations, and expected
 
 ***
 
-#Problem
+# Problem
 In every company regardless of size, there will always be employees. Years ago, the way employers kept track of their employees is through documentation. Each employee had an individual file, stored away in a file cabinet. This method of employee management was all that companies could do back then, and it had many weaknesses. Any changes had to be performed manually with a pen, the files were made of paper, so they were susceptible to water damage and writing errors. They also did not account for human error, such as when a person working on the file missed out a field or so. 
 With the advent of computers, having a good employee management system allows a company to have some peace of mind when it comes to keeping track of their employees. This service is valuable to our organization as it also applies to us, as we have employees to manage and also this is our source of revenue as we are the developers for this project.
 
 ***
-#Scope/Initial Requirements
+# Scope/Initial Requirements
 	In this day and age, there are thousands of companies globally with varying sizes, and all of them share one need in common – the need for an easier way to manage their employees. One solution to their problems is an Employee Management System. An Employee Management System is a program that allows a company to more efficiently manage their employees, by providing an easy-to-use, and secure platform for them to use. This program will allow administrators to add, remove or modify an employee’s record with ease. It is also secure, as the data can be stored on a cloud – as insurance for the company should they face any hardware malfunction. In the end, our goal is to create an Employee Management System for companies to purchase and use. It should be noted however, that this program mainly functions as a Management System for Employee tracking, and should not be used for anything else as the program has its limitations. The limitations involve most anything outside the scope of this project, so it will not function well as an inventory management system, for example. The current stakeholders are the development team, and our goal is as follows:
 -	To create a usable Employee Management System
 -	To improve the User Interface of the system
@@ -33,17 +33,17 @@ With the advent of computers, having a good employee management system allows a 
 
 ***
 
-#Cost estimation & Funding strategy
+# Cost estimation & Funding strategy
 The estimated cost of the project ranges from rm3600 – rm5000, depending on additional functionalities outside of our project scope. Our pricing follows a fixed rate as our working hours are not stable, and since we are students, we work on it while keeping in mind the deadline. The approach that we are taking in order to get the funding for this, is that we are requesting for 25% of the cost as a deposit in order for us to start working on the project.
 
 
 ***
-#Risk Management Strategy
+# Risk Management Strategy
 Management of risk is a vital task for the Project Leader/Manager. The initial task is to identify the potential risk posed to the project which can be seen in the Initial Risk List after the project team discussed and identified them. The mitigation strategies implemented are going to be discussed below.
 
 ***
 
-#Initial Risk List
+# Initial Risk List
 This is the initial risk list; the risks are listed in priority order from top to bottom. Descriptions are provided below the table. Risks with a pre-mitigation magnitude of 2.0 or below are not listed.
 
 ***
