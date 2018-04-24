@@ -54,7 +54,25 @@ This is the initial risk list; the risks are listed in priority order from top t
 
 8.	Assumptions: - Asad
 A list of key assumptions and decisions (if applicable).
-9.	Software development process: - Asad
+# Software development process: - Asad
+
+## Agile Methodology (Scrum Agile Model)
+The Scrum Agile Model is inspired by the Iterative and Incremental model, It defines a way for a team to work to reach a common goal. This development lifecycle recognizes and assumes that requirements and goals need to change and challenges the assumptions within traditional waterfall model approaches. The Scrum model is a data-driven approach to sharing information and process improvements.
+
+The model consists of 3 attributes
+### 1)	Scrum Roles
+i.	Product Owner
+ii.	Scrum Master
+iii.	Scrum Team
+### 2)	 Scrum Artifacts
+i.	Product Backlog
+ii.	Spring Backlog
+iii.	Burn down chart
+### 3)	 Scrum Ceremonies
+i.	Sprint Planning
+ii.	Daily Scrum
+iii.	Spring Review & Retrospective
+
 An indication of the process being followed (if applicable).
 10.	Other project details (where applicable): 
 a.	team makeup (resourcing plan)
